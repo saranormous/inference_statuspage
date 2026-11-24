@@ -163,4 +163,4 @@ baseten,baseten_g2fm66c8w70d,2026-11-17T17:54:10.716-08:00,2026-11-17T18:32:34.0
 baseten,baseten_hmyts6546vzf,2026-11-18T07:38:17.753-08:00,2026-11-18T08:05:40.883-08:00,27,feed,Elevated errors on GLM-5.3-Flash on Model APIs,minor,Model APIs
 baseten,baseten_l383p20q1zhp,2026-11-18T10:08:36.532-08:00,2026-11-18T10:19:30.143-08:00,10,feed,Outage on app.baseten.co. Inference is not affected,major,"Model Management API,Web Application"
 modal,modal_114,2026-11-18T23:35:00Z,2026-11-19T01:39:15Z,124,feed,Datadog integrations disrupted,major,
-modal,modal_115,2026-11-21T00:52:00Z,2026-11-21T01:02:00Z,10,feed,Sandbox v1 scheduling degraded,minor,Sandboxes
+modal,modal_115,2026-11-21T00:52:00Z,2026-11-21T01:02:00Z,10,feed,Sandbox scheduling degraded,minor,Sandboxes
