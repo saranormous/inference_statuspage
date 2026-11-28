@@ -163,4 +163,4 @@ baseten,baseten_hmyts6546vzf,2026-11-18T07:38:17.753-08:00,2026-11-18T08:05:40.8
 baseten,baseten_l383p20q1zhp,2026-11-18T10:08:36.532-08:00,2026-11-18T10:19:30.143-08:00,10,feed,Outage on app.baseten.co. Inference is not affected,major,"Model Management API,Web Application"
 modal,modal_113,2026-11-18T23:35:00Z,2026-11-19T01:39:15Z,124,feed,Datadog integrations disrupted,major,
 modal,modal_114,2026-11-21T00:52:00Z,2026-11-21T01:02:00Z,10,feed,Sandbox scheduling degraded,minor,Sandboxes
-modal,modal_115,2026-11-27T14:52:00Z,2026-11-27T15:09:00Z,17,feed,Deployment Degradation,minor,
+modal,modal_115,2026-11-27T14:52:00Z,2026-11-27T15:09:00Z,17,feed,Volume V1 and Deployment Degradation,minor,Volumes
