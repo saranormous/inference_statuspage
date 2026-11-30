@@ -96,7 +96,6 @@ modal,modal_94,2026-06-03T13:03:00Z,2026-06-03T13:52:00Z,49,feed,auth subsystem 
 modal,modal_95,2026-06-16T15:20:00Z,2026-06-16T15:20:00Z,0,feed,CLI volume operations disrupted,minor,Volumes
 modal,modal_96,2026-06-16T16:52:00Z,2026-06-16T17:18:00Z,26,feed,Container scheduling /  app deploys down,major,GPU functions
 modal,modal_97,2026-06-29T21:02:00Z,2026-06-29T21:02:00Z,0,feed,Storage degraded - impacting app creation,minor,
-baseten,baseten_k01yx61pmsqg,2026-07-01T03:30:46.000-07:00,2026-07-01T04:30:11.000-07:00,59,feed,Elevated errors in a single EU cluster,major,Dedicated Inference
 baseten,baseten_4v8v1mwdzrpq,2026-07-02T15:00:12.000-07:00,2026-07-02T16:13:51.428-07:00,73,feed,Degraded metrics performance in dashboard and API. **Inference is not affected**,minor,Model Management API
 baseten,baseten_dqwfrxx93m21,2026-07-02T17:21:01.047-07:00,2026-07-02T17:36:48.646-07:00,15,feed,Elevated inference 500s for a subset of models deployed in 1 cluster,minor,Dedicated Inference
 baseten,baseten_1xrz0dzks8y1,2026-07-02T19:59:34.232-07:00,2026-07-02T21:25:22.479-07:00,85,feed,Elevated errors for GLM 5.2 on Model APIs. **Dedicated Inference is not affected**,major,Model APIs
@@ -164,3 +163,4 @@ baseten,baseten_l383p20q1zhp,2026-11-18T10:08:36.532-08:00,2026-11-18T10:19:30.1
 modal,modal_113,2026-11-18T23:35:00Z,2026-11-19T01:39:15Z,124,feed,Datadog integrations disrupted,major,
 modal,modal_114,2026-11-21T00:52:00Z,2026-11-21T01:02:00Z,10,feed,Sandbox scheduling degraded,minor,Sandboxes
 modal,modal_115,2026-11-27T14:52:00Z,2026-11-27T15:09:00Z,17,feed,Volume V1 and Deployment Degradation,minor,Volumes
+baseten,baseten_vb8ybbcwdc67,2026-11-29T16:51:55.000-08:00,2026-11-29T17:11:00.000-08:00,19,feed,Elevated errors for models deployed in single US cluster due to provider outage,minor,Dedicated Inference
