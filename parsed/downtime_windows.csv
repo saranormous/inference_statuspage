@@ -93,7 +93,6 @@ modal,modal_91,2026-06-03T13:03:00Z,2026-06-03T13:52:00Z,49,feed,auth subsystem 
 modal,modal_92,2026-06-16T15:20:00Z,2026-06-16T15:20:00Z,0,feed,CLI volume operations disrupted,minor,Volumes
 modal,modal_93,2026-06-16T16:52:00Z,2026-06-16T17:18:00Z,26,feed,Container scheduling /  app deploys down,major,GPU functions
 modal,modal_94,2026-06-29T21:02:00Z,2026-06-29T21:02:00Z,0,feed,Storage degraded - impacting app creation,minor,
-baseten,baseten_dqwfrxx93m21,2026-07-02T17:21:01.047-07:00,2026-07-02T17:36:48.646-07:00,15,feed,Elevated inference 500s for a subset of models deployed in 1 cluster,minor,Dedicated Inference
 baseten,baseten_1xrz0dzks8y1,2026-07-02T19:59:34.232-07:00,2026-07-02T21:25:22.479-07:00,85,feed,Elevated errors for GLM 5.2 on Model APIs. **Dedicated Inference is not affected**,major,Model APIs
 baseten,baseten_2jf94qj81np7,2026-07-06T14:08:27.631-07:00,2026-07-06T14:22:15.137-07:00,13,feed,Elevated inference 500s — network outage in our cloud provider in Delaware,minor,Dedicated Inference
 baseten,baseten_mpxvkc4rcj0s,2026-07-08T09:50:15.000-07:00,2026-07-08T11:45:29.000-07:00,115,feed,Metrics degradation in UI and API. **Inference not affected**,minor,Model Management API
@@ -165,3 +164,4 @@ modal,modal_115,2026-11-21T00:52:00Z,2026-11-21T01:02:00Z,10,feed,Sandbox schedu
 modal,modal_116,2026-11-27T14:52:00Z,2026-11-27T15:09:00Z,17,feed,Volume V1 and Deployment Degradation,minor,Volumes
 baseten,baseten_vb8ybbcwdc67,2026-11-29T16:51:55.000-08:00,2026-11-29T17:11:00.000-08:00,19,feed,Elevated errors for models deployed in single US cluster due to provider outage,minor,Dedicated Inference
 baseten,baseten_rc0h5qj7lqnl,2026-12-01T23:03:21.124-08:00,2026-12-01T23:43:38.670-08:00,40,feed,Elevated errors for Kimi-K3 in US,minor,Model APIs
+baseten,baseten_27pf4l0j08rl,2026-12-07T15:09:29.000-08:00,2026-12-07T15:34:57.000-08:00,25,feed,"Degraded performance on Kimi K3, Kimi K3.1, and GLM 5.3 on Model APIs",minor,Model APIs
