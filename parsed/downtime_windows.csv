@@ -91,8 +91,6 @@ modal,modal_89,2026-06-03T13:03:00Z,2026-06-03T13:52:00Z,49,feed,auth subsystem 
 modal,modal_90,2026-06-16T15:20:00Z,2026-06-16T15:20:00Z,0,feed,CLI volume operations disrupted,minor,Volumes
 modal,modal_91,2026-06-16T16:52:00Z,2026-06-16T17:18:00Z,26,feed,Container scheduling /  app deploys down,major,GPU functions
 modal,modal_92,2026-06-29T21:02:00Z,2026-06-29T21:02:00Z,0,feed,Storage degraded - impacting app creation,minor,
-baseten,baseten_mpxvkc4rcj0s,2026-07-08T09:50:15.000-07:00,2026-07-08T11:45:29.000-07:00,115,feed,Metrics degradation in UI and API. **Inference not affected**,minor,Model Management API
-baseten,baseten_66x9fhdch2jt,2026-07-09T07:14:42.000-07:00,2026-07-09T07:28:16.000-07:00,13,feed,Elevated inference 500s for models deployed in 1 US-east cluster,minor,Dedicated Inference
 baseten,baseten_dxz0s6v14mj9,2026-07-12T17:04:01.056-07:00,2026-07-12T19:10:34.363-07:00,126,feed,Partial Outage on Model APIs,major,Model APIs
 baseten,baseten_8qvwtc5323pt,2026-07-16T02:06:26.585-07:00,2026-07-16T03:25:13.885-07:00,78,feed,Elevated errors in accessing the Baseten UI. **Inference is not affected**,minor,"Model Management API,Web Application"
 baseten,baseten_rtc6l0sdjwyr,2026-07-17T17:22:55.697-07:00,2026-07-17T17:28:34.425-07:00,5,feed,Elevated inference errors in 1 Canada cluster due to provider network outage,minor,Dedicated Inference
@@ -164,4 +162,6 @@ baseten,baseten_27pf4l0j08rl,2026-12-07T15:09:29.000-08:00,2026-12-07T15:34:57.0
 baseten,baseten_nkqryrlvq098,2026-12-08T17:19:43.893-08:00,2026-12-08T17:47:41.995-08:00,27,feed,Elevated errors on US-only Kimi K3 on Model APIs,major,Model APIs
 baseten,baseten_6851p1kxsjxq,2026-12-08T17:35:40.548-08:00,2026-12-08T19:16:25.460-08:00,100,feed,Outage on US-only GLM 5.4 on Model APIs,major,Model APIs
 modal,modal_115,2026-12-09T10:34:37Z,2026-12-09T10:53:53Z,19,feed,Image pulls from Dockerhub rate limited,minor,
+baseten,baseten_djy15t3ljt9r,2026-12-09T14:00:13.000-08:00,2026-12-09T19:59:29.000-08:00,359,feed,Elevated replica startup failures for models in two US-based clusters,minor,Dedicated Inference
 modal,modal_116,2026-12-09T17:32:50Z,2026-12-09T17:32:50Z,0,feed,Scheduled maintenance: Control plane maintenance,minor,
+baseten,baseten_f3p9sszrnfh7,2026-12-10T10:15:58.000-08:00,2026-12-10T10:55:14.000-08:00,39,feed,Elevated replica startup failures for models in a two US-based clusters,minor,Dedicated Inference
