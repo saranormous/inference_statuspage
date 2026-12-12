@@ -91,7 +91,6 @@ modal,modal_89,2026-06-03T13:03:00Z,2026-06-03T13:52:00Z,49,feed,auth subsystem 
 modal,modal_90,2026-06-16T15:20:00Z,2026-06-16T15:20:00Z,0,feed,CLI volume operations disrupted,minor,Volumes
 modal,modal_91,2026-06-16T16:52:00Z,2026-06-16T17:18:00Z,26,feed,Container scheduling /  app deploys down,major,GPU functions
 modal,modal_92,2026-06-29T21:02:00Z,2026-06-29T21:02:00Z,0,feed,Storage degraded - impacting app creation,minor,
-baseten,baseten_dxz0s6v14mj9,2026-07-12T17:04:01.056-07:00,2026-07-12T19:10:34.363-07:00,126,feed,Partial Outage on Model APIs,major,Model APIs
 baseten,baseten_8qvwtc5323pt,2026-07-16T02:06:26.585-07:00,2026-07-16T03:25:13.885-07:00,78,feed,Elevated errors in accessing the Baseten UI. **Inference is not affected**,minor,"Model Management API,Web Application"
 baseten,baseten_rtc6l0sdjwyr,2026-07-17T17:22:55.697-07:00,2026-07-17T17:28:34.425-07:00,5,feed,Elevated inference errors in 1 Canada cluster due to provider network outage,minor,Dedicated Inference
 baseten,baseten_7m95k31r6w6l,2026-07-18T15:40:12.086-07:00,2026-07-18T16:12:32.235-07:00,32,feed,GLM 5.2 Model API partial outage due to provider network failure,major,Model APIs
@@ -165,3 +164,4 @@ modal,modal_115,2026-12-09T10:34:37Z,2026-12-09T10:53:53Z,19,feed,Image pulls fr
 baseten,baseten_djy15t3ljt9r,2026-12-09T14:00:13.000-08:00,2026-12-09T19:59:29.000-08:00,359,feed,Elevated replica startup failures for models in two US-based clusters,minor,Dedicated Inference
 modal,modal_116,2026-12-09T17:32:50Z,2026-12-09T17:32:50Z,0,feed,Scheduled maintenance: Control plane maintenance,minor,
 baseten,baseten_f3p9sszrnfh7,2026-12-10T10:15:58.000-08:00,2026-12-10T10:55:14.000-08:00,39,feed,Elevated replica startup failures for models in a two US-based clusters,minor,Dedicated Inference
+baseten,baseten_zq45756z5qmw,2026-12-11T21:29:44.000-08:00,2026-12-11T21:59:34.049-08:00,29,feed,Elevated errors on multiple models on Model APIs,minor,Model APIs
